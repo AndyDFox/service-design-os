@@ -11,11 +11,12 @@ Service design work (research findings, journeys, backstage processes, opportuni
 
 ## The approach
 
-- Store the work as **linked records**: one Markdown file per record, with structured fields at the top. Alternatively this could be driven from Sharepoint Lists.
+- Store the work as a knowledgebase - **linked records**: one Markdown file per record, with structured fields at the top. Alternatively this could be driven from Sharepoint Lists.
 - People do the analysis, with or without AI. **People decide what's true.**
-- AI pulls the records together into **living outputs** such as service maps and opportunity backlogs.
+- An app pulls the records together into **living outputs** such as service maps and opportunity backlogs. Apps can be created manually, using Claude Code, or using a MS Power App.
 - The files live in the **client's or consultancy's own environment**: SharePoint, Google Drive, a Git repo or a shared drive.
-- The client can keep it going after the consultant leaves.
+- The knowledgebase and service model can be integrated into a service codebase once a digital service / tool is developed.
+- The client / service team can use and update it after the consultant leaves.
 
 More detail: [docs/idea.md](docs/idea.md)
 
