@@ -11,7 +11,7 @@ Service design work (research findings, journeys, backstage processes, opportuni
 
 ## The approach
 
-- Store the work as **linked records**: one Markdown file per record, with structured fields at the top.
+- Store the work as **linked records**: one Markdown file per record, with structured fields at the top. Alternatively this could be driven from Sharepoint Lists.
 - People do the analysis, with or without AI. **People decide what's true.**
 - AI pulls the records together into **living outputs** such as service maps and opportunity backlogs.
 - The files live in the **client's or consultancy's own environment**: SharePoint, Google Drive, a Git repo or a shared drive.
